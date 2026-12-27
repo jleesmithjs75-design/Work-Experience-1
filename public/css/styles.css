@@ -268,7 +268,7 @@ img {
 
 .hero-media {
   width: 600px;
-  flex-shrink: 0;
+  flex-shrink: 1;
 }
 
 .hero-image {
@@ -797,7 +797,7 @@ img {
   }
 
   .hero-inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
     align-items: stretch;
     gap: 32px;
   }
