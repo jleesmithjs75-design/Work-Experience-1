@@ -806,10 +806,15 @@ img {
 
   .hero-media {
     width: 100%;
+    min-width: 0;
   }
 }
 
 @media (max-width: 768px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+
   h1 {
     font-size: 40px;
   }
