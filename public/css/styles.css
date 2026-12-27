@@ -660,6 +660,14 @@ img {
   gap: 64px;
 }
 
+.form-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .contact-form label {
   display: block;
   font-weight: 700;
